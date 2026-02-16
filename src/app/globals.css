@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #0A0A0A;
+  --foreground: #EDEDED;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* Custom animation for sources appearing */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.5s ease-out forwards;
+}
+
+/* Prose styles for markdown report - dark theme */
+.prose h1 {
+  @apply text-2xl font-bold mt-6 mb-4 text-white;
+}
+
+.prose h2 {
+  @apply text-xl font-bold mt-5 mb-3 text-gray-200;
+}
+
+.prose h3 {
+  @apply text-lg font-semibold mt-4 mb-2 text-gray-300;
+}
+
+.prose p {
+  @apply mb-4 text-gray-400 leading-relaxed;
+}
+
+.prose ul {
+  @apply list-disc pl-6 mb-4 space-y-1;
+}
+
+.prose ol {
+  @apply list-decimal pl-6 mb-4 space-y-1;
+}
+
+.prose li {
+  @apply text-gray-400;
+}
+
+.prose strong {
+  @apply font-semibold text-gray-200;
+}
+
+.prose code {
+  @apply px-1 py-0.5 rounded text-sm font-mono;
+  background-color: #131415;
+  color: #00E599;
+}
+
+.prose blockquote {
+  @apply pl-4 italic text-gray-400 my-4;
+  border-left: 4px solid rgba(0, 229, 153, 0.3);
+}
+
+.prose a {
+  @apply text-gray-300 underline;
+}
+
+.prose a:hover {
+  color: #00E599;
+}
